@@ -39,6 +39,43 @@ dZiner can work with different textual representation for materials. You can eve
 - [Example 5 - WDR5 Ligand Inverse Design](https://mehradans92.github.io/dZiner/inverse_design.html)
 - [Example 6 - Human-in-the-loop design of more soluble molecules with IBM's embedding model (smi-TED)](https://mehradans92.github.io/dZiner/solubility_inference_IBM_representation_learning.html)
   
+# Reproducing the Results in the Paper
+
+The benchmarks in the paper were produced with the configuration below. Because the agent runs at a
+non-zero sampling temperature and the model APIs do not expose a seed, individual runs are not
+bit-for-bit reproducible, which is why every condition is reported as five independent runs.
+
+| Setting | Value |
+| --- | --- |
+| Code commit | `a6f7d33` |
+| Agent LLMs | `gpt-4o-2024-08-06`, `claude-3-5-sonnet-20240620` |
+| Embedding model | `text-embedding-3-large` |
+| Agent temperature | 0.3 (0.4 for the WDR5 task) |
+| `max_tokens` | 8192 |
+| `max_iterations` (agent steps) | 120 |
+| `n_design_iterations` | 25 |
+| Runs per condition | 5 |
+
+Raw per-iteration outputs and full agent traces for every run are in `paper/results/`, and the
+benchmarking notebooks are `paper/1.binding-WDR5-benchmarking.ipynb`,
+`paper/2.CO2-adsorption-benchmarking.ipynb` and `paper/3.Surfactant-CMC-benchmarking.ipynb`.
+
+### Cost of a run
+
+Mean token usage and number of model calls for one run producing 20 candidates, taken from the agent
+traces in `paper/results/`. Tokens are reported instead of a price because rates and model
+availability change, so a current cost is the token count multiplied by the provider's rate.
+
+| Task | Backbone | Tokens | Model calls |
+| --- | --- | ---: | ---: |
+| CMC | GPT-4o | 297,878 | 47 |
+| CMC | Claude 3.5 Sonnet | 342,939 | 48 |
+| CO<sub>2</sub> adsorption | GPT-4o | 746,210 | 66 |
+| CO<sub>2</sub> adsorption | Claude 3.5 Sonnet | 416,416 | 50 |
+
+Token counts were not recorded in the WDR5 traces. Surrogate evaluation is additional to the above
+and is negligible for the learned surrogates, while for WDR5 it is dominated by AutoDock Vina.
+
 # Citation
 
 For more details checkout [preprint](https://arxiv.org/abs/2410.03963) and if you are using our methodology, please consider citing us using the citation below:
