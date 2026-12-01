@@ -37,6 +37,7 @@ setup(
     keywords="dziner",
     name="dziner",
     packages=find_packages(include=["dziner", "dziner.*"]),
+    package_data={"dziner": ["sascorer_data/*.pkl.gz"]},
     test_suite="tests",
     tests_require=test_requirements,
     url="https://github.com/mehradnas92/dziner",
