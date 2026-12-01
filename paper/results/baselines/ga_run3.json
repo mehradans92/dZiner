@@ -1,0 +1,109 @@
+{
+ "method": "ga",
+ "run": 3,
+ "budget": 20,
+ "seed_smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+ "best": -7.3,
+ "history": [
+  {
+   "smiles": "C=CC(=CC(=CN=CCNC)NC(=O)c1ccccc1Cl)[N+](=O)[O-]",
+   "score": -6.1,
+   "evaluation": 1
+  },
+  {
+   "smiles": "O=C(Nc1cc([N+](=O)[O-])ccc1N1CCNCC1)c1ccccc1Cl",
+   "score": -7.2,
+   "evaluation": 2
+  },
+  {
+   "smiles": "CN1CCN(c2ccc([N+](=O)[O-])cc2NC(=O)c2ccccc2Cl)CC1",
+   "score": -6.9,
+   "evaluation": 3
+  },
+  {
+   "smiles": "CC1C(C[O-])=CC(NC(=O)c2ccccc2Cl)=CN2CCNCC12",
+   "score": -6.9,
+   "evaluation": 4
+  },
+  {
+   "smiles": "CN1CCN1c1ccc([N+](=O)[O-])cc1NC(=O)c1ccccc1Cl",
+   "score": -6.9,
+   "evaluation": 5
+  },
+  {
+   "smiles": "CN1CCN(c2ccc([N+](=O)[O-])cc2NC(=O)c2ccccc2Cl)NC1",
+   "score": -7.1,
+   "evaluation": 6
+  },
+  {
+   "smiles": "CN1CCC=CC([N+](=O)[O-])=CC(NC(=O)c2ccccc2Cl)=CNCC1",
+   "score": -6.5,
+   "evaluation": 7
+  },
+  {
+   "smiles": "CN1CCN(c2ccc([N+](=O)[O-])cc2NC(=O)C2=[SH]C=CC=C2Cl)CC1",
+   "score": -6.7,
+   "evaluation": 8
+  },
+  {
+   "smiles": "CC=CC(C(=CN1CCNCC1)NC(=O)c1ccccc1Cl)[N+](=O)[O-]",
+   "score": -6.9,
+   "evaluation": 9
+  },
+  {
+   "smiles": "CCC(=CC(=CN1CCNCC1)NC(=O)c1ccccc1Cl)[N+](=O)[O-]",
+   "score": -6.6,
+   "evaluation": 10
+  },
+  {
+   "smiles": "C=CC=C(N(C(=O)c1ccccc1Cl)N1CCNCC1)[N+](=O)[O-]",
+   "score": -6.3,
+   "evaluation": 11
+  },
+  {
+   "smiles": "O=CNc1cc([N+](=O)[O-])c2cc1NCCNCC2",
+   "score": -5.8,
+   "evaluation": 12
+  },
+  {
+   "smiles": "O=[N+]([O-])c1ccc(N2CCNCC2)c(N(O)c2ccccc2Cl)c1",
+   "score": -6.7,
+   "evaluation": 13
+  },
+  {
+   "smiles": "O=[N+]([O-])c1ccc(N2CCNCC2)c(NC2CC=CC=C(Cl)C2)c1",
+   "score": -7.3,
+   "evaluation": 14
+  },
+  {
+   "smiles": "O=C(Nc1cc([N+](=O)[O-])ccc1N1CCCCN1)c1ccccc1Cl",
+   "score": -7.3,
+   "evaluation": 15
+  },
+  {
+   "smiles": "O=C(NC=CC(=C=CN1CCNCC1)[N+](=O)[O-])c1ccccc1Cl",
+   "score": -6.6,
+   "evaluation": 16
+  },
+  {
+   "smiles": "Nc1ccccc1C(=O)Nc1cc([N+](=O)[O-])ccc1N1CCNCC1",
+   "score": -7.1,
+   "evaluation": 17
+  },
+  {
+   "smiles": "C#CC=CC=CC(=O)Nc1cc([N+](=O)[O-])ccc1N1CCNCC1",
+   "score": -6.6,
+   "evaluation": 18
+  },
+  {
+   "smiles": "O=C(Nc1cc([N+](=O)[O-])ccc1N1CCNCC1)c1ccccc1Cl",
+   "score": -7.2,
+   "evaluation": 19
+  },
+  {
+   "smiles": "CC(Nc1ccc([N+](=O)[O-])cc1NC(=O)c1ccccc1Cl)C1=CNC(=O)NC1",
+   "score": -7.2,
+   "evaluation": 20
+  }
+ ]
+}

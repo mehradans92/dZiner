@@ -1,0 +1,1482 @@
+[
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.2,
+  "score": -7.2
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1C(=O)NCCCCN",
+  "paper_score": -7.1,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CCO",
+  "paper_score": -7.3,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CCOCC(=O)NCCCC[C@@H](C(=O)N)NC(=O)CCCCC(=O)N",
+  "paper_score": -5.7,
+  "score": -6.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CCOC",
+  "paper_score": -6.9,
+  "score": -6.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4F)CC1",
+  "paper_score": -7.6,
+  "score": -7.6
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C(F)(F)F)CC1",
+  "paper_score": -7.1,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4OC)CC1",
+  "paper_score": -7.3,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C)CC1",
+  "paper_score": -7.5,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4[N+]([O-])=O)CC1",
+  "paper_score": -7.3,
+  "score": -6.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4CC)CC1",
+  "paper_score": -7.3,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C#N)CC1",
+  "paper_score": -6.8,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4Cl)CC1",
+  "paper_score": -7.0,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4OCC)CC1",
+  "paper_score": -6.6,
+  "score": -6.7
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C(C)C)CC1",
+  "paper_score": -7.1,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C6=CC=CC=C6)CC1",
+  "paper_score": -8.0,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=N4)CC1",
+  "paper_score": -7.0,
+  "score": -7.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(0)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC1OC1=CC=C4)CC1",
+  "paper_score": -8.3,
+  "score": -8.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4)C=C2)CC1",
+  "paper_score": -8.3,
+  "score": -8.4
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4OC)C=C2)CC1",
+  "paper_score": -7.9,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4F)C=C2)CC1",
+  "paper_score": -8.3,
+  "score": -7.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C(F)(F)F)C=C2)CC1",
+  "paper_score": -8.0,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4O)C=C2)CC1",
+  "paper_score": -7.5,
+  "score": -7.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C#N)C=C2)CC1",
+  "paper_score": -7.5,
+  "score": -7.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4[N+](=O)[O-])C=C2)CC1",
+  "paper_score": -7.7,
+  "score": -7.6
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CN=C4)C=C2)CC1",
+  "paper_score": -8.0,
+  "score": -8.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4OC(F)(F)F)C=C2)CC1",
+  "paper_score": -7.7,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4N(C)C)C=C2)CC1",
+  "paper_score": -7.6,
+  "score": -7.4
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4S(=O)(=O)N)C=C2)CC1",
+  "paper_score": -7.1,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C6=CC=CC=C6)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -8.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C(C)(C)C)C=C2)CC1",
+  "paper_score": -7.2,
+  "score": -7.2
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(1)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4S(=O)(=O)C6=CC=CC=C6)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4)C=C2)CC1",
+  "paper_score": -8.3,
+  "score": -8.4
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C(=O)NCCCCN)C=C2)CC1",
+  "paper_score": -7.6,
+  "score": -7.7
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C(=O)NCCN)C=C2)CC1",
+  "paper_score": -7.8,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4C5=CC=CC=C5)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -8.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4C5=CC=CC=C5)C=C2)CC1",
+  "paper_score": -9.0,
+  "score": -9.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4OC5=CC=CC=C5)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.2
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4C(F)(F)F)C=C2)CC1",
+  "paper_score": -8.0,
+  "score": -7.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4C#N)C=C2)CC1",
+  "paper_score": -7.5,
+  "score": -7.6
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4C)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4CC)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=CC=C4OCCO)C=C2)CC1",
+  "paper_score": -7.7,
+  "score": -7.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=NC=C4)C=C2)CC1",
+  "paper_score": -8.5,
+  "score": -8.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=NC=C4C(F)(F)F)C=C2)CC1",
+  "paper_score": -7.9,
+  "score": -7.6
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=NC=C4C)C=C2)CC1",
+  "paper_score": -7.9,
+  "score": -7.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=NC=C4[N+]([O-])=O)C=C2)CC1",
+  "paper_score": -7.5,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(2)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C4=CC=NC=C4C(=O)O)C=C2)CC1",
+  "paper_score": -7.5,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.2,
+  "score": -7.2
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1C(=O)NCCCCN",
+  "paper_score": -7.1,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.4,
+  "score": -7.4
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=C(OC)C=C4)CC1",
+  "paper_score": -7.1,
+  "score": -6.4
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OC)C=C4)CC1",
+  "paper_score": -7.5,
+  "score": -6.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCC)C=C4)CC1",
+  "paper_score": -7.9,
+  "score": -6.5
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCC)C=C4)CC1",
+  "paper_score": -7.7,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4)CC1",
+  "paper_score": -8.2,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCCC)C=C4)CC1",
+  "paper_score": -8.2,
+  "score": -7.7
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCCCC)C=C4)CC1",
+  "paper_score": -6.9,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4C(F)(F)F)CC1",
+  "paper_score": -8.4,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4C#N)CC1",
+  "paper_score": -7.4,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4OC)CC1",
+  "paper_score": -7.0,
+  "score": -7.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4C)CC1",
+  "paper_score": -7.9,
+  "score": -7.2
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4OC(F)(F)F)CC1",
+  "paper_score": -7.1,
+  "score": -7.1
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(3)",
+  "iteration": 20,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(C#N)C=C2C4=CC=C(OCCCC)C=C4SC(F)(F)F)CC1",
+  "paper_score": -7.1,
+  "score": -7.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1C4=CC=CC=C4",
+  "paper_score": -7.9,
+  "score": -8.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC=CC=C4",
+  "paper_score": -8.4,
+  "score": -8.7
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 3,
+  "smiles": "CN(CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC)C4=CC=CC=C4",
+  "paper_score": -7.4,
+  "score": -7.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CC=C5C=C4",
+  "paper_score": -9.3,
+  "score": -8.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CC=C5C=C4",
+  "paper_score": -8.7,
+  "score": -8.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CC=C5CCC4",
+  "paper_score": -9.0,
+  "score": -9.3
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CS5C=C4",
+  "paper_score": -8.9,
+  "score": -8.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3C(F)(F)F)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CC=C5C=C4",
+  "paper_score": -8.8,
+  "score": -9.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CN5C=C4",
+  "paper_score": -9.2,
+  "score": -9.0
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CS5C=C4",
+  "paper_score": -8.9,
+  "score": -8.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=NNN=C5C=C4",
+  "paper_score": -8.6,
+  "score": -8.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CS5C=C4",
+  "paper_score": -8.9,
+  "score": -8.8
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CC=CC=C5S4",
+  "paper_score": -8.8,
+  "score": -8.9
+ },
+ {
+  "model": "gpt-4o",
+  "run": "WDR5-20-it(4)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(NCCCC(N)=O)C=C2)CC1C4=CC5=CCOCC5C=C4",
+  "paper_score": -8.6,
+  "score": -9.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.6,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -7.6,
+  "score": -7.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C#N)C=C2)CC1",
+  "paper_score": -7.6,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)CC1",
+  "paper_score": -8.4,
+  "score": -8.5
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)NC)C=C2)CC1",
+  "paper_score": -8.3,
+  "score": -8.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 6,
+  "smiles": "CN1CCN(CC(=O)N)CC1C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)N)C=C2",
+  "paper_score": -7.9,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=C(F)C=CC4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)CC1",
+  "paper_score": -8.1,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(=O)CC3=CC=CC4=CC=CC=C43)C=C(C(=O)N)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -7.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 9,
+  "smiles": "CN1CCN(CC2=CC=C(NC(C3=CC=CC4=CC=CC=C43)=O)C(C(=O)N)=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)NCCN)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 11,
+  "smiles": "CCN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)CC1",
+  "paper_score": -7.9,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C(F)=C(C(=O)N)C=C2)CC1",
+  "paper_score": -8.0,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(=N)C3=CC=CC4=CC=CC=C43)C=C(C(=O)N)C=C2)CC1",
+  "paper_score": -7.9,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)C(C)C1",
+  "paper_score": -8.7,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC4=CC=CC=C43)=O)C=C(C(=O)NC)C=C2)C(C)C1",
+  "paper_score": -8.6,
+  "score": -8.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(F)C4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)C(C)C1",
+  "paper_score": -8.8,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(Cl)C4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)C(C)C1",
+  "paper_score": -8.9,
+  "score": -8.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 18,
+  "smiles": "CCN1CCN(C2=C(NC(C3=CC=C(Cl)C4=CC=CC=C43)=O)C=C(C(=O)N)C=C2)C(C)C1",
+  "paper_score": -8.7,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(0)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(Cl)C4=CC=CC=C43)=O)C=C(C(=O)NCO)C=C2)C(C)C1",
+  "paper_score": -8.3,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=CC=C4)C=C2)CC1",
+  "paper_score": -8.3,
+  "score": -8.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(N)C=C4)C=C2)CC1",
+  "paper_score": -7.8,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCC(=O)O)C=C4)C=C2)CC1",
+  "paper_score": -8.4,
+  "score": -7.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCC(=O)NC5CC5)C=C4)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NC5=CC=CC=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -8.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NC5=CC=C(F)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -9.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NC5=CC=NC=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.2,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCNC5=CC=CC=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -9.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCNC5=CC=C(O)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -9.1,
+  "score": -8.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCNC5=CC=C(OC)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.5,
+  "score": -8.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCNC5=CC=C(O)C=C5)C=C4)N=C2)CC1",
+  "paper_score": -8.9,
+  "score": -8.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCCNC5=CC=C(O)C=C5F)C=C4)C=C2)CC1",
+  "paper_score": -7.4,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCOC5=CC=C(O)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -8.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCOC5=CC=C(O)C(F)=C5)C=C4)C=C2)CC1",
+  "paper_score": -8.9,
+  "score": -9.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C4=CC=C(NCCSC5=CC=C(O)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -7.4,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=NC(NC(C3=CC=CC=C3Cl)=O)=C(C4=CC=C(NCCOC5=CC=C(O)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -9.5,
+  "score": -9.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=NC(NC(C3=CC=CC=C3Cl)=O)=C(C4=CC=C(NCCOC5=CC=C(O)C(F)=C5)C=C4)C=C2)CC1",
+  "paper_score": -9.3,
+  "score": -7.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(1)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=NC(NC(C3=CC=CC=C3Cl)=O)=C(C4=CC=C(NCCCOC5=CC=C(O)C=C5)C=C4)C=C2)CC1",
+  "paper_score": -7.4,
+  "score": -8.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.2,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NCCCCC(=O)N)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -6.8,
+  "score": -7.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 3,
+  "smiles": "CN1CCN(CC(O)C)C(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)C1",
+  "paper_score": -6.5,
+  "score": -6.5
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.4,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=C(F)C=C4)CC1",
+  "paper_score": -7.3,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 6,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=C(F)C=C4)CC1",
+  "paper_score": -8.0,
+  "score": -7.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 7,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3O)=O)C=C(C#N)C=C2C4=CC=C(F)C=C4)CC1",
+  "paper_score": -7.7,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 8,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3OC)=O)C=C(C#N)C=C2C4=CC=C(F)C=C4)CC1",
+  "paper_score": -7.2,
+  "score": -7.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 9,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=C(F)C=C4)C(=O)C1",
+  "paper_score": -8.0,
+  "score": -8.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 10,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=C(OC)C=C(F)C=C4)C(=O)C1",
+  "paper_score": -7.3,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 11,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)C(=O)C1",
+  "paper_score": -8.3,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 12,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC(OC)=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)C(=O)C1",
+  "paper_score": -8.0,
+  "score": -8.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 13,
+  "smiles": "CN1CCN(COC2=C(NC(C3=CC(OC)=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)C(=O)C1",
+  "paper_score": -7.7,
+  "score": -7.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 14,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Br)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)C(=O)C1",
+  "paper_score": -8.2,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 15,
+  "smiles": "CN1CCN(CC2=C(NC(C3=CC=CC=C3Br)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4OC)C(=O)C1",
+  "paper_score": -7.2,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 16,
+  "smiles": "CN1C(=O)CN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)CCN1C",
+  "paper_score": -8.5,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 17,
+  "smiles": "CN1C(=O)CN(CC2=C(NC(C3=C(F)C=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)CCN1C",
+  "paper_score": -7.7,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 18,
+  "smiles": "CN1C(=O)CN(COC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC=C(F)C=C4)CCN1C",
+  "paper_score": -8.3,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(2)",
+  "iteration": 19,
+  "smiles": "CN1C(=O)CN(CC2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C(F)(F)F)C=C2C4=CC(C#N)=C(F)C=C4)CCN1C",
+  "paper_score": -7.6,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -7.2,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NCCCCC(=O)N)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1",
+  "paper_score": -6.8,
+  "score": -7.7
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 3,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -7.8,
+  "score": -6.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C(=O)O)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -7.4,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=C(F)C=C4)CC1CO",
+  "paper_score": -7.0,
+  "score": -7.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=NC=C4)CC1CO",
+  "paper_score": -6.3,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 7,
+  "smiles": "CN1CCC(O)CC1C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4",
+  "paper_score": -6.9,
+  "score": -7.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC(O)=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -6.7,
+  "score": -7.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -7.7,
+  "score": -7.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 10,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3F)=O)C=C([N+]([O-])=O)C=C2C4=CC=C(OC)C=C4)CC1CO",
+  "paper_score": -6.9,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C(C#N)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -7.2,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=C(O)C=C4)CC1CO",
+  "paper_score": -6.9,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC(C(F)(F)F)=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4)CC1CO",
+  "paper_score": -7.2,
+  "score": -7.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=C(F)C=C4)CC1CO",
+  "paper_score": -7.1,
+  "score": -7.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4F)CC1CO",
+  "paper_score": -7.3,
+  "score": -7.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC(F)=C4)CC1CO",
+  "paper_score": -7.0,
+  "score": -6.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC(F)=CC=C4)CC1CO",
+  "paper_score": -7.1,
+  "score": -6.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=C(F)C=CC=C4)CC1CO",
+  "paper_score": -7.2,
+  "score": -7.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC=C4C)CC1CO",
+  "paper_score": -7.0,
+  "score": -6.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(3)",
+  "iteration": 20,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2C4=CC=CC(C)=C4)CC1CO",
+  "paper_score": -7.1,
+  "score": -6.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 0,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1",
+  "paper_score": -6.7,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 1,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C4=CC=CC=C42)CC1",
+  "paper_score": -7.9,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 2,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NCCCCC(N)=O)=O)C=C([N+]([O-])=O)C4=CC=CC=C42)CC1",
+  "paper_score": -8.0,
+  "score": -8.0
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 3,
+  "smiles": "NCCN(C1=C(NC(C2=CC=CC=C2NCCCCC(N)=O)=O)C=C([N+]([O-])=O)C3=CC=CC=C31)CCN",
+  "paper_score": -6.5,
+  "score": -7.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 4,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NCCCCC(N)=O)=O)C=C(C#N)C4=CC=CC=C42)CC1",
+  "paper_score": -7.5,
+  "score": -6.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 5,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(N4CCOCC4)C=C3NCCCCC(N)=O)=O)C=C([N+]([O-])=O)C4=CC=CC=C42)CC1",
+  "paper_score": -7.2,
+  "score": -6.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 6,
+  "smiles": "CN1CCN(C2=C(NC(C3=NC=CC=C3NCCCCC(N)=O)=O)C=C([N+]([O-])=O)C4=CC=CC=C42)CC1",
+  "paper_score": -7.3,
+  "score": -6.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 7,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(O)C=C3NCCCCC(N)=O)=O)C=C([N+]([O-])=O)C4=CC=CC=C42)CC1",
+  "paper_score": -7.2,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 8,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=CC=C52)CC1",
+  "paper_score": -9.2,
+  "score": -8.2
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 9,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC(F)=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=CC=C52)CC1",
+  "paper_score": -8.5,
+  "score": -8.3
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 10,
+  "smiles": "CCNCCN(C1=C(NC(C2=CC=CC=C2NC3CCN(CC3)C(N)=O)=O)C=C([N+]([O-])=O)C4=CC=CC=C41)CC",
+  "paper_score": -8.0,
+  "score": -7.9
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 11,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=C(OC)C=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=CC=C52)CC1",
+  "paper_score": -9.0,
+  "score": -7.5
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 12,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C(C(F)(F)F)C5=CC=CC=C52)CC1",
+  "paper_score": -9.0,
+  "score": -8.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 13,
+  "smiles": "CN1CCN(C2=C(NC(C3=NC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=CC=C52)CC1",
+  "paper_score": -8.2,
+  "score": -7.5
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 14,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4=O)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=CC=C52)CC1",
+  "paper_score": -8.2,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 15,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=C(F)C=C52)CC1",
+  "paper_score": -8.8,
+  "score": -8.1
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 16,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=C(Cl)C=C52)CC1",
+  "paper_score": -8.9,
+  "score": -7.4
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 17,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=C(OC)C=CC=C52)CC1",
+  "paper_score": -8.7,
+  "score": -7.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 18,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=C(N)C=C52)CC1",
+  "paper_score": -8.6,
+  "score": -7.8
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 19,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=C(CN)C=C52)CC1",
+  "paper_score": -8.8,
+  "score": -7.6
+ },
+ {
+  "model": "anthropic",
+  "run": "WDR5-20-it(4)",
+  "iteration": 20,
+  "smiles": "CN1CCN(C2=C(NC(C3=CC=CC=C3NC4CCN(CC4)C(N)=O)=O)C=C([N+]([O-])=O)C5=CC=C(CO)C=C52)CC1",
+  "paper_score": -8.9,
+  "score": -7.5
+ }
+]
