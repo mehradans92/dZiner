@@ -1,0 +1,633 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Comparison Against Conventional Optimizers &#8212; dZiner 0.1 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=6b58acad" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=e1a75a79"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'baselines';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Example 6 - Human-in-the-loop design of more soluble molecules with IBM’s embedding model (smi-TED)" href="solubility_inference_IBM_representation_learning.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo_transparent.png" class="logo__image only-light" alt="dZiner 0.1 documentation - Home"/>
+    <img src="_static/logo_transparent.png" class="logo__image only-dark pst-js-only" alt="dZiner 0.1 documentation - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="index.html">dZiner</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quick_start.html">Quick start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Co2_adorption_MOF.html">Example 1 - MOF Organic Linker Design for CO2 Adsorption</a></li>
+<li class="toctree-l1"><a class="reference internal" href="peptide-hemolytic.html">Example 2 - Desigining Peptides with a Lower Hemolytic Activity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="surfactant-cmc.html">Example 3 - Low CMC Surfactant Design</a></li>
+<li class="toctree-l1"><a class="reference internal" href="docking_GNINA_vs_AutoDockVina.html">Example 4 - Different Choices of Surrogate for Docking Inference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="inverse_design.html">Example 5 - WDR5 Ligand Inverse Design</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solubility_inference_IBM_representation_learning.html">Example 6 - Human-in-the-loop design of more soluble molecules with IBM’s embedding model (smi-TED)</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Comparison Against Conventional Optimizers</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+<a href="https://github.com/mehradans92/dziner" target="_blank"
+   class="btn btn-sm btn-source-repository-button"
+   title="Source repository"
+   data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+
+</a>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/baselines.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Comparison Against Conventional Optimizers</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-the-baselines-work">How the baselines work</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#protocol">Protocol</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#results">Results</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#knowledge-or-iteration">Knowledge or iteration?</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="comparison-against-conventional-optimizers">
+<h1>Comparison Against Conventional Optimizers<a class="headerlink" href="#comparison-against-conventional-optimizers" title="Link to this heading">#</a></h1>
+<p>dZiner is designed for problems where each property evaluation is expensive, so the
+relevant question is not what an optimizer reaches in the limit but what it reaches
+in a few tens of calls. In
+<a class="reference external" href="https://github.com/mehradans92/dziner/blob/main/paper/baseline_optimizers.py">this analysis</a>
+we compare dZiner against a genetic algorithm and a random-mutation control on the
+WDR5 ligand task, all capped at 20 oracle calls.</p>
+<section id="how-the-baselines-work">
+<h2>How the baselines work<a class="headerlink" href="#how-the-baselines-work" title="Link to this heading">#</a></h2>
+<p>Both baselines operate on SELFIES rather than SMILES. The seed molecule encodes to a
+string of 45 SELFIES tokens, beginning <code class="docutils literal notranslate"><span class="pre">[C][N][C][C][N][Branch2]...</span></code>, and because
+the SELFIES grammar is self-correcting, any sequence of tokens decodes to a
+chemically valid molecule. This matters at a small budget: random single-character
+edits to the seed’s SMILES string yield a valid molecule only 28% of the time,
+against 100% for single-token edits to its SELFIES, so a SMILES operator would burn
+most of its 20 calls on broken strings rather than on chemistry.</p>
+<p>A <strong>mutation</strong> picks one of the 45 positions at random and does one of three things:
+replaces the token with another drawn from a 29-token alphabet, inserts a new token
+at that position, or deletes the token. The alphabet is the semantically robust
+SELFIES alphabet restricted to C, N, O, F, Cl, Br, S and the ring and branch tokens.
+Charged tokens are excluded because inserting them next to the seed’s nitro group
+produces radicals that Vina refuses to dock. Single-token edits translate into
+recognisable chemical moves. Three examples drawn from the seed:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">O</span><span class="o">=</span><span class="n">C</span><span class="p">(</span><span class="n">Nc1cc</span><span class="p">([</span><span class="n">N</span><span class="o">+</span><span class="p">](</span><span class="o">=</span><span class="n">O</span><span class="p">)[</span><span class="n">O</span><span class="o">-</span><span class="p">])</span><span class="n">ccc1N1CCCNC1</span><span class="p">)</span><span class="n">c1ccccc1Cl</span>   <span class="n">piperazine</span> <span class="n">expanded</span> <span class="n">to</span> <span class="n">a</span> <span class="n">diazepane</span>
+<span class="n">C</span><span class="o">=</span><span class="p">[</span><span class="n">N</span><span class="o">+</span><span class="p">]([</span><span class="n">O</span><span class="o">-</span><span class="p">])</span><span class="n">c1ccc</span><span class="p">(</span><span class="n">N2CCN</span><span class="p">(</span><span class="n">C</span><span class="p">)</span><span class="n">CC2</span><span class="p">)</span><span class="n">c</span><span class="p">(</span><span class="n">NC</span><span class="p">(</span><span class="o">=</span><span class="n">O</span><span class="p">)</span><span class="n">c2ccccc2Cl</span><span class="p">)</span><span class="n">c1</span>   <span class="n">nitro</span> <span class="n">group</span> <span class="n">relocated</span>
+<span class="n">O</span><span class="o">=</span><span class="n">C</span><span class="p">(</span><span class="n">NCC1</span><span class="o">=</span><span class="n">CNCC</span><span class="o">=</span><span class="n">N1</span><span class="p">)</span><span class="n">c1ccccc1Cl</span>                      <span class="n">aromatic</span> <span class="n">core</span> <span class="n">replaced</span>
+</pre></div>
+</div>
+<p>This mutation operator follows the SELFIES-based genetic algorithm of
+<a class="reference external" href="https://arxiv.org/abs/1909.11655">Nigam et al.</a>, which likewise relies on the
+robustness of SELFIES to avoid expert-defined mutation rules. A <strong>crossover</strong>, which
+that work does not use, cuts the token sequences of two parents at random points and
+joins the prefix of one to the suffix of the other.</p>
+<p>The <strong>genetic algorithm</strong> runs these operators in generations of 10. Each generation
+proposes 10 molecules, using crossover 30% of the time once more than one parent
+exists and mutation otherwise, docks all 10, then takes the 5 best-scoring molecules
+seen so far as the parents of the next generation. A 20-call budget therefore buys
+the initial population and one round of selection.</p>
+<p>The <strong>random-mutation control</strong> applies the same mutation operator to the seed 20
+times independently, with no crossover and no selection. Comparing it against the GA
+separates what the operator contributes from what evolution contributes.</p>
+<p>Evolutionary methods are not inherently knowledge-free, but the knowledge has to be
+compiled in beforehand. It enters as curated operators, as in
+<a class="reference external" href="https://doi.org/10.1021/jacsau.6c00094">R²GB-GA</a>, which restricts mutation to 362
+medicinal-chemistry reaction templates so edits land on synthetically reasonable
+sites; as constraints inside the crossover, as in
+<a class="reference external" href="https://pubs.rsc.org/sc/article/10/12/3567/622712/A-graph-based-genetic-algorithm-and-generative">GB-GA</a>,
+which discards macrocycles, allene centres in rings and bad valences; or as filters
+and fitness terms. In each case a chemist encodes the rule as SMARTS or as code
+before the run, and acting on a new piece of literature means editing the
+implementation. The operators used here are deliberately generic, so this comparison
+measures a knowledge-free GA; a template-driven GA would be a stronger baseline on
+synthetic accessibility, though its templates are still fixed for the duration of a
+run. dZiner differs in when the knowledge arrives: guidelines are retrieved from the
+literature during the run and constraints are given as natural-language text, so
+changing the design brief changes no code.</p>
+</section>
+<section id="protocol">
+<h2>Protocol<a class="headerlink" href="#protocol" title="Link to this heading">#</a></h2>
+<p>Every method starts from WDR5-0102,
+<code class="docutils literal notranslate"><span class="pre">CN1CCN(C2=C(NC(C3=CC=CC=C3Cl)=O)C=C([N+]([O-])=O)C=C2)CC1</span></code>, and is scored by
+AutoDock Vina through <code class="docutils literal notranslate"><span class="pre">dockstring</span></code> against the WDR5 receptor in this repository.
+Each gets 20 oracle calls per run over 5 independent runs.</p>
+<p>The dZiner curves come from the WDR5 runs reported in the paper, re-scored here.
+<code class="docutils literal notranslate"><span class="pre">dockstring</span></code> builds the ligand conformer with RDKit before Vina runs, so a different
+RDKit version gives a different starting pose and a slightly different score; the
+seed is -6.7 in the paper and -6.9 on the current stack. Re-scoring puts every
+number on this page on one software stack. Vina itself is seeded, so repeat calls on
+a fixed stack are deterministic.</p>
+<p>Candidates are screened with RDKit before docking, requiring a successful parse, no
+radical electrons and a successful ETKDG embedding. This criterion agrees with
+dZiner’s own validity label on all 192 of its WDR5 proposals, 17 invalid and 175
+valid, with no disagreements. The screen means the baselines spend all 20 calls on
+molecules the oracle will score, whereas dZiner only learns a proposal is bad once
+the tool rejects it and averaged 18.5 successful calls out of 20. The budget
+accounting therefore favours the baselines.</p>
+</section>
+<section id="results">
+<h2>Results<a class="headerlink" href="#results" title="Link to this heading">#</a></h2>
+<a class="reference internal image-reference" href="_images/baseline_comparison.png"><img alt="Best docking score so far against number of oracle calls" src="_images/baseline_comparison.png" style="width: 100%;" />
+</a>
+<p>Best docking score reached so far against oracle calls, in kcal/mol, lower is
+better. Shaded bands are the standard error over 5 runs.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Method</p></th>
+<th class="head"><p>Best per run (kcal/mol)</p></th>
+<th class="head"><p>Mean</p></th>
+<th class="head"><p>Gain over seed</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>dZiner (Claude 3.5 Sonnet)</p></td>
+<td><p>-8.8, -9.7, -8.3, -7.7, -8.6</p></td>
+<td><p><strong>-8.62</strong></p></td>
+<td><p>1.72</p></td>
+</tr>
+<tr class="row-odd"><td><p>dZiner (GPT-4o)</p></td>
+<td><p>-8.1, -8.5, -9.0, -8.0, -9.3</p></td>
+<td><p><strong>-8.58</strong></p></td>
+<td><p>1.68</p></td>
+</tr>
+<tr class="row-even"><td><p>Random mutation</p></td>
+<td><p>-7.4, -7.5, -8.2, -8.2, -8.0</p></td>
+<td><p>-7.86</p></td>
+<td><p>0.96</p></td>
+</tr>
+<tr class="row-odd"><td><p>Genetic algorithm</p></td>
+<td><p>-7.6, -8.2, -7.3, -7.8, -7.2</p></td>
+<td><p>-7.62</p></td>
+<td><p>0.72</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Both dZiner configurations improve on the seed by about 1.7 kcal/mol, roughly twice
+the gain of either baseline, and the separation is larger than the spread across
+runs. The curves show where that comes from: dZiner matches the score the GA reaches
+after its full 20 calls within 2 to 3 calls, and the score random mutation reaches
+after 20 calls within 3 calls, then keeps improving. The baselines spend their budget
+recovering ground dZiner covers in its first few proposals.</p>
+<p>The GA does not separate from the random control, and here ends marginally behind
+it. With 20 calls it has evaluated its initial population and selected once, so the
+outcome is dominated by the mutation operator rather than by selection. That is the
+expected behaviour of an evolutionary method at this budget, and it is the reason
+the control is included.</p>
+</section>
+<section id="knowledge-or-iteration">
+<h2>Knowledge or iteration?<a class="headerlink" href="#knowledge-or-iteration" title="Link to this heading">#</a></h2>
+<p>A separate question is whether dZiner’s advantage comes from the retrieved knowledge
+or simply from running any iterative loop over an oracle. A
+<a class="reference external" href="https://github.com/mehradans92/dziner/blob/main/paper/4.exploration-vs-exploitation.ipynb">separate ablation</a>
+answers this by running the same agent on the same task with literature retrieval
+switched off. It reaches -7.80 with GPT-4o and -7.98 with Claude 3.5 Sonnet, against
+-8.78 for both models with retrieval on. Those four numbers were produced on a
+single software stack, so they are directly comparable to each other.</p>
+<p>The knowledge-free agent therefore lands in the same -7.6 to -8.0 band as the
+genetic algorithm and random mutation, despite having the full agentic loop, the
+same budget and the same oracle. The iterative workflow alone buys roughly what a
+conventional optimizer buys. The separation only appears once design guidelines are
+retrieved from the literature.</p>
+<p>These runs characterise the low-budget regime only. A genetic algorithm given
+thousands of calls will likely find stronger binders than anything here. Docking
+score is also a proxy; a lower Vina score does not establish higher measured
+affinity.</p>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="solubility_inference_IBM_representation_learning.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Example 6 - Human-in-the-loop design of more soluble molecules with IBM’s embedding model (smi-TED)</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-the-baselines-work">How the baselines work</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#protocol">Protocol</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#results">Results</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#knowledge-or-iteration">Knowledge or iteration?</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024, Mehrad Ansari.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
